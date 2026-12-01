@@ -35,6 +35,8 @@
                 'Telefone: ' + phone + '\n' +
                 'Serviço: ' + service + '\n' +
                 'Mensagem: ' + message;
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: 'whatsapp_form_submit' });
             window.open('https://wa.me/5521968752021?text=' + encodeURIComponent(text), '_blank');
         });
     });
