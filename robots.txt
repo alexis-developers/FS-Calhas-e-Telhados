@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fbcalhasetelhados.com.br/sitemap.xml
+Sitemap: https://fbcalhasecoberturas.com.br/sitemap.xml
