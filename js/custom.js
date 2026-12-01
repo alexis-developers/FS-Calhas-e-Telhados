@@ -29,7 +29,7 @@
             var phone = data.get('phone') || '';
             var service = data.get('select-services') || '';
             var message = data.get('message') || data.get('comment') || '';
-            var text = 'Olá! Vim pelo site de vocês e preciso de orçamento.\n\n' +
+            var text = 'Olá, encontrei vocês através do site de vocês, estou precisando de orçamento.\n\n' +
                 'Nome: ' + name + '\n' +
                 'E-mail: ' + email + '\n' +
                 'Telefone: ' + phone + '\n' +
