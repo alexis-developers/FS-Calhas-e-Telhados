@@ -4,6 +4,16 @@
   height: auto;
   max-width: 100%;
 }
+.header-area.style-1.background-gray-light .te-site-logo .fb-brand-logo,
+.te-header-menu-area.te-sticky_menu .te-site-logo .fb-brand-logo,
+.te-menu-sidebar-logo .fb-brand-logo {
+  background-color: #182b54;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+.header-area.style-1:not(.background-gray-light) .te-header-menu-area:not(.te-sticky_menu) .te-mobile-menu-bar a i {
+  color: #ffffff;
+}
 .fb-company-details {
   color: #fff;
   padding-top: 24px;
